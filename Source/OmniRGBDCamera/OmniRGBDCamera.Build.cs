@@ -1,4 +1,4 @@
-// Copyright Epic Games, Inc. All Rights Reserved.
+// Copyright (c) 2026 TU Dortmund University and Westphalian University of Applied Sciences. SPDX-License-Identifier: MIT
 
 using UnrealBuildTool;
 using System.IO;

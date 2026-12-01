@@ -94,6 +94,24 @@ If you use UnrealMVS in your research, please cite:
 
 ---
 
+## License
+
+This plugin is released under the [MIT License](LICENSE).
+
+### Third-Party
+
+| Component | License | Location |
+| --- | --- | --- |
+| [basalt-headers](https://github.com/RoblabWh/basalt-headers) | BSD-3-Clause | `ThirdParty/basalt-headers` (submodule) |
+| ↳ [Eigen](https://gitlab.com/libeigen/eigen) | MPL-2.0 | `ThirdParty/basalt-headers/thirdparty/eigen` |
+| ↳ [Sophus](https://github.com/strasdat/Sophus) | MIT | `ThirdParty/basalt-headers/thirdparty/Sophus` |
+| ↳ [cereal](https://github.com/USCiLab/cereal) | BSD-3-Clause | `ThirdParty/basalt-headers/thirdparty/cereal` |
+| [MCAP](https://github.com/foxglove/mcap) (C++ headers) | MIT | `ThirdParty/mcap` |
+| [Material Symbols](https://github.com/google/material-design-icons) (UI icons) | Apache-2.0 | `Content/UI/icon`, license in `ThirdParty/material-symbols` |
+
+The TU Dortmund and WHS logos in `docs/assets` are trademarks of their respective
+universities and are not covered by the MIT License.
+
 ## Acknowledgements
 
 This project was created in cooperation between **TU Dortmund University** and
